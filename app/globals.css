@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top, rgba(215, 178, 109, 0.18), transparent 28%),
+    radial-gradient(circle at 85% 15%, rgba(16, 44, 40, 0.42), transparent 26%),
+    radial-gradient(circle at 20% 80%, rgba(126, 84, 36, 0.18), transparent 24%),
+    linear-gradient(180deg, #050608 0%, #0a0d10 48%, #060708 100%);
+  color: #f7f1e4;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.06;
+  background-image:
+    linear-gradient(rgba(255, 245, 229, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 245, 229, 0.02) 1px, transparent 1px);
+  background-size: 88px 88px;
+  mask-image: radial-gradient(circle at center, black, transparent 85%);
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(215, 178, 109, 0.08), transparent 34%),
+    radial-gradient(circle at 100% 20%, rgba(17, 56, 48, 0.16), transparent 28%);
+  mix-blend-mode: screen;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .section-shell {
+    @apply mx-auto max-w-7xl;
+  }
+}
