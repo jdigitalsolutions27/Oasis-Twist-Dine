@@ -1,4 +1,6 @@
-import { menuItems } from "@/data/menu";
+import Image from "next/image";
+
+import { menuItems, menuShowcases } from "@/data/menu";
 import { createMetadata } from "@/lib/seo";
 import { PageHeader } from "@/components/page-header";
 
@@ -30,9 +32,35 @@ export default function MenuPage() {
           {categories.map((category) => (
             <div
               key={category}
-              className="rounded-[2rem] border border-white/10 bg-white/5 p-6 sm:p-8"
+              className="rounded-[2rem] border border-[rgba(243,223,178,0.14)] bg-[linear-gradient(135deg,rgba(255,255,255,0.04),rgba(13,29,28,0.34),rgba(23,18,13,0.68))] p-6 sm:p-8"
             >
               <h2 className="font-serif text-4xl text-foreground">{category}</h2>
+              <div className="mt-8 grid gap-4 lg:grid-cols-3">
+                {menuShowcases[category].map((sample) => (
+                  <div
+                    key={sample.title}
+                    className="overflow-hidden rounded-[1.75rem] border border-[rgba(243,223,178,0.14)] bg-black/20"
+                  >
+                    <div className="relative h-56">
+                      <Image
+                        src={sample.image}
+                        alt={sample.title}
+                        fill
+                        className="object-cover"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
+                    </div>
+                    <div className="p-5">
+                      <p className="font-serif text-2xl text-foreground">
+                        {sample.title}
+                      </p>
+                      <p className="mt-2 text-sm leading-7 text-muted">
+                        {sample.note}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
               <div className="mt-8 grid gap-6 lg:grid-cols-2">
                 {menuItems
                   .filter((item) => item.category === category)

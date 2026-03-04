@@ -12,6 +12,12 @@ export type MenuItem = {
   price: string;
 };
 
+export type MenuShowcaseItem = {
+  title: string;
+  note: string;
+  image: string;
+};
+
 export const menuItems: MenuItem[] = [
   {
     category: "Starters",
@@ -189,3 +195,106 @@ export const menuItems: MenuItem[] = [
     price: "₱560"
   }
 ];
+
+export const menuShowcases: Record<MenuCategory, MenuShowcaseItem[]> = {
+  Starters: [
+    {
+      title: "Refined Seafood Starter",
+      note: "A visual cue for the crudo and shellfish-led opening courses.",
+      image:
+        "https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      title: "Vegetable-Led First Course",
+      note: "A plated presentation for smoked beet, citrus, and chevre styles.",
+      image:
+        "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      title: "Warm Bread & Butter Service",
+      note: "An elegant reference for the truffle ember bread experience.",
+      image:
+        "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1400&q=80"
+    }
+  ],
+  "Signature Plates": [
+    {
+      title: "Atlantic Salmon",
+      note: "Representative plating for our citrus-finished salmon course.",
+      image:
+        "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      title: "Black Angus Tenderloin",
+      note: "A close match for the composed steak presentation on the menu.",
+      image:
+        "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      title: "Butter-Poached Lobster",
+      note: "Luxury seafood plating aligned with the lobster signature dish.",
+      image:
+        "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1400&q=80"
+    }
+  ],
+  "Chef Specials": [
+    {
+      title: "Lamb Saddle Inspiration",
+      note: "A chef-driven plated lamb course with a refined modern finish.",
+      image:
+        "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      title: "Scallop Tasting Plate",
+      note: "Representative shellfish presentation for the scallop and uni course.",
+      image:
+        "https://images.unsplash.com/photo-1560717845-968823efbee1?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      title: "Roasted Poultry Course",
+      note: "A premium plated reference for the chicken supreme preparation.",
+      image:
+        "https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=1400&q=80"
+    }
+  ],
+  Desserts: [
+    {
+      title: "Mille-Feuille Style Dessert",
+      note: "Layered pastry presentation for the vanilla bean finish.",
+      image:
+        "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      title: "Chocolate Finale",
+      note: "A rich plated dessert matching the dark chocolate sphere mood.",
+      image:
+        "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      title: "Creme Brulee Detail",
+      note: "A close dessert reference for caramelized custard presentation.",
+      image:
+        "https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?auto=format&fit=crop&w=1400&q=80"
+    }
+  ],
+  "Wine & Drinks": [
+    {
+      title: "Champagne Pour",
+      note: "An elegant service moment for the champagne prelude.",
+      image:
+        "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      title: "Reserve Wine Service",
+      note: "A visual sample for the white and red wine selections.",
+      image:
+        "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      title: "Craft Cocktail Ritual",
+      note: "A premium reference for the mocktail and Old Fashioned offerings.",
+      image:
+        "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1400&q=80"
+    }
+  ]
+};
